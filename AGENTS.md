@@ -33,4 +33,5 @@ use the editor.
 - Preserve the imported TanStack Start route structure and source design; migration should not redesign the app.
 - Store source rules, documented arithmetic templates, exam defaults and user attempts in Lovable Cloud; keep the book in private Cloud storage so the source can be read without exposing file bytes publicly.
 - Generate questions with a closed arithmetic grammar and each rule's documented template, never dynamic code execution; verify generated answers before persisting attempts.
+- Render generated question expressions and numeric answers with KaTeX through the shared math formatter, keeping math direction isolated from Arabic prose.
 - Keep visitor sessions anonymous as in the original project and scope every private data operation to the verified session.
