@@ -1,0 +1,15 @@
+{
+  "source": "https://github.com/faisalshalahi305-gif/project-0d80107b-e373-4614-9f9a-c47273b751e7",
+  "capabilities": [
+    {"capability":"application code and design","source":"GitHub repository","outcome":"copy exactly, then apply the four requested additions","status":"in_progress","next_action":"copy source and verify routes"},
+    {"capability":"database schema and drizzle migrations","source":"drizzle/migrations","outcome":"create a fresh Lovable Cloud database with the same tables","status":"pending","next_action":"enable Cloud and apply migrations"},
+    {"capability":"chapter-one rules and exam defaults","source":".lovable/imports/chapter-one","outcome":"import 187 public rules and ten 20-question defaults","status":"pending","next_action":"validate and seed supplied JSON"},
+    {"capability":"application records","source":"no record export","outcome":"start with a fresh database as requested","status":"accepted","next_action":"none"},
+    {"capability":"existing user identities and history","source":"no auth export","outcome":"do not import old users or history as requested","status":"accepted","next_action":"none"},
+    {"capability":"anonymous visitor sessions and authorization","source":"src/lib/auth.ts and RLS migrations","outcome":"preserve source behavior and per-user data boundaries","status":"pending","next_action":"verify sign-up/session and ownership"},
+    {"capability":"private book storage","source":"training-books storage policies","outcome":"preserve storage support; PDF viewing is not required by the user","status":"pending","next_action":"preserve schema and code without importing book bytes"},
+    {"capability":"AI book extraction","source":"@lovable.dev/ai-gateway","outcome":"preserve source integration","status":"pending","next_action":"verify safe code path where credentials permit"},
+    {"capability":"public endpoints, schedules, payments and external webhooks","source":"repository inspection","outcome":"none detected","status":"verified","next_action":"none"},
+    {"capability":"requested rule selection, rule directory and math rendering","source":"user request","outcome":"add after exact source copy","status":"pending","next_action":"implement and test desktop/mobile behavior"}
+  ]
+}
